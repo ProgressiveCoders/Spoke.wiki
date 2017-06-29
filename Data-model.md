@@ -1,6 +1,8 @@
 * [Assignment](#assignment)
 * [Campaign](#campaign)
 * [Campaign-contact](#campaign-contact)
+* [Canned-response](#canned-response)
+* [Interaction-step](#interaction-step)
 
 ***
 
