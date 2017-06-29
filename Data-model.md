@@ -86,7 +86,7 @@
 * organization_id: requiredString(),
 * created_at: timestamp()
 
-### organization (after migration)
+### organization (flattened)
 * id: type.string(),
 * name: requiredString(),
 * created_at: timestamp(),
