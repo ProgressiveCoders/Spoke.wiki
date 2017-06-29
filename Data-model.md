@@ -136,6 +136,7 @@
 * role: requiredString().enum('OWNER', 'ADMIN', 'TEXTER')
 
 ### zip-code
+`In case you are curious, yes there are zip codes that each map to multiple cities (100 or so) and timezones.`
 * zip: requiredString(),
 * city: requiredString(),
 * state: requiredString(),
