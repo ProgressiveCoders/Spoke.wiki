@@ -1,6 +1,6 @@
-#Welcome to the Spoke wiki!
+# Welcome to the Spoke wiki!
 
-###Manually testable user stories - 
+### Manually testable user stories - 
 
 1. As a new user, I can visit localhost:3000/invite/invite_hashid, view a popup modal from auth0, create an account and then be redirected to the spoke site at localhost:3000
 
