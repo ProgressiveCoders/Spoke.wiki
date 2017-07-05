@@ -1,1 +1,11 @@
 [Simple SQL queries and their RethinkDB equivs](https://rethinkdb.com/docs/sql-to-reql/python/)
+
+Example query translations:
+
+SQL
+
+`SELECT title, answer_options, question, script from interaction_step join campaign on interaction_step.campaign_id = campaign.id where title = 'Cats';`
+
+ReQL (in Data Explorer)
+
+`r.db('spokedev').table('interaction_step').innerJoin(r.db('spokedev').table('campaign'),function(interaction_step, campaign){return interaction_step["campaign_id"]==campaign["id"]}).pluck({"right":"title", "left": ["answer_options","question","script"]}).filter({"right": {"title":"Cats"}}).zip()`
