@@ -1,0 +1,1 @@
+[Simple SQL queries and their RethinkDB equivs](https://rethinkdb.com/docs/sql-to-reql/python/)
