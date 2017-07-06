@@ -148,3 +148,130 @@ There is one script per campaign. All of the content of a script is contained wi
 * location: type.point().required().allowNull(false),
 * timezone_offset: type.number().required().allowNull(false),
 * has_dst: type.boolean().required().allowNull(false)
+
+
+### Changes to questions:
+
+**Before migration:**
+
+```{
+    "left": {
+        "answer_option":  "" ,
+        "answer_options": [
+        {
+        "interaction_step_id":  "d48489e3-14a0-57ad-a3fd-e60cf7479215" ,
+        "value":  "Yes"
+        } ,
+        {
+        "interaction_step_id":  "569a1035-af4f-5d22-84c9-63a630596169" ,
+        "value":  "No"
+        } ,
+        {
+        "interaction_step_id":  "6a74aecc-cffe-545b-a0a2-dae38ca7fd0f" ,
+        "value":  "No but I'd like to hear more about cat events"
+        }
+        ] ,
+        "campaign_id":  "69f6205f-0f59-49ac-a58c-7bfcba9ad80e" ,
+        "created_at": Sat Jul 01 2017 01:41:51 GMT+00:00 ,
+        "id":  "aa237c45-cca4-5f03-91a4-5b6042afeb02" ,
+        "parent_interaction_id":  "" ,
+        "question":  "Can you attend this cat event?" ,
+        "script":  "Hello {firstName}. I'm {texterFirstName}."
+    }
+}
+
+
+{
+    "left": {
+        "answer_option":  "" ,
+        "answer_options": [ ],
+        "campaign_id":  "69f6205f-0f59-49ac-a58c-7bfcba9ad80e" ,
+        "created_at": Sat Jul 01 2017 01:41:51 GMT+00:00 ,
+        "id":  "d48489e3-14a0-57ad-a3fd-e60cf7479215" ,
+        "parent_interaction_id":  "" ,
+        "question":  "" ,
+        "script":  "Great {firstName}! Please bring {catName}."
+    }
+}
+
+{
+    "left": {
+    "answer_option":  "" ,
+    "answer_options": [ ],
+    "campaign_id":  "69f6205f-0f59-49ac-a58c-7bfcba9ad80e" ,
+    "created_at": Sat Jul 01 2017 01:41:51 GMT+00:00 ,
+    "id":  "569a1035-af4f-5d22-84c9-63a630596169" ,
+    "parent_interaction_id":  "" ,
+    "question":  "" ,
+    "script":  "Sorry to hear that. Have a nice day {firstName}!"
+    }
+}
+
+{
+    "left": {
+    "answer_option":  "" ,
+    "answer_options": [ ],
+    "campaign_id":  "69f6205f-0f59-49ac-a58c-7bfcba9ad80e" ,
+    "created_at": Sat Jul 01 2017 01:41:51 GMT+00:00 ,
+    "id":  "6a74aecc-cffe-545b-a0a2-dae38ca7fd0f" ,
+    "parent_interaction_id":  "" ,
+    "question":  "" ,
+    "script": "Great {firstName}! You and {catName} can attend any of our Sunday catnip crawls. Tell me your email address and I'll send you more details."
+    }
+}```
+
+
+**After migration:**
+
+```{
+    "left": {
+        "answer_option":  "" ,
+        "answer_options": [ ],
+        "campaign_id":  "69f6205f-0f59-49ac-a58c-7bfcba9ad80e" ,
+        "created_at": Sat Jul 01 2017 01:41:51 GMT+00:00 ,
+        "id":  "aa237c45-cca4-5f03-91a4-5b6042afeb02" ,
+        "parent_interaction_id":  "" ,
+        "question":  "Can you attend this cat event?" ,
+        "script":  "Hello {firstName}. I'm {texterFirstName}."
+    }
+}
+
+
+{
+    "left": {
+        "answer_option":  "Yes" ,
+        "answer_options": [ ],
+        "campaign_id":  "69f6205f-0f59-49ac-a58c-7bfcba9ad80e" ,
+        "created_at": Sat Jul 01 2017 01:41:51 GMT+00:00 ,
+        "id":  "d48489e3-14a0-57ad-a3fd-e60cf7479215" ,
+        "parent_interaction_id":  "aa237c45-cca4-5f03-91a4-5b6042afeb02" ,
+        "question":  "" ,
+        "script":  "Great {firstName}! Please bring {catName}."
+    }
+}
+
+{
+    "left": {
+    "answer_option":  "No" ,
+    "answer_options": [ ],
+    "campaign_id":  "69f6205f-0f59-49ac-a58c-7bfcba9ad80e" ,
+    "created_at": Sat Jul 01 2017 01:41:51 GMT+00:00 ,
+    "id":  "569a1035-af4f-5d22-84c9-63a630596169" ,
+    "parent_interaction_id":  "aa237c45-cca4-5f03-91a4-5b6042afeb02" ,
+    "question":  "" ,
+    "script":  "Sorry to hear that. Have a nice day {firstName}!"
+    }
+}
+
+{
+    "left": {
+    "answer_option":  "No but I'd like to hear more about cat events" ,
+    "answer_options": [ ],
+    "campaign_id":  "69f6205f-0f59-49ac-a58c-7bfcba9ad80e" ,
+    "created_at": Sat Jul 01 2017 01:41:51 GMT+00:00 ,
+    "id":  "6a74aecc-cffe-545b-a0a2-dae38ca7fd0f" ,
+    "parent_interaction_id":  "aa237c45-cca4-5f03-91a4-5b6042afeb02" ,
+    "question":  "" ,
+    "script": "Great {firstName}! You and {catName} can attend any of our Sunday catnip crawls. Tell me your email address and I'll send you more details."
+    }
+}```
