@@ -154,7 +154,8 @@ There is one script per campaign. All of the content of a script is contained wi
 
 **Before migration:**
 
-```{
+```
+{
     "left": {
         "answer_option":  "" ,
         "answer_options": [
@@ -218,12 +219,12 @@ There is one script per campaign. All of the content of a script is contained wi
     "question":  "" ,
     "script": "Great {firstName}! You and {catName} can attend any of our Sunday catnip crawls. Tell me your email address and I'll send you more details."
     }
-}```
-
-
+}
+```
 **After migration:**
 
-```{
+```
+{
     "left": {
         "answer_option":  "" ,
         "answer_options": [ ],
@@ -235,7 +236,6 @@ There is one script per campaign. All of the content of a script is contained wi
         "script":  "Hello {firstName}. I'm {texterFirstName}."
     }
 }
-
 
 {
     "left": {
@@ -274,4 +274,5 @@ There is one script per campaign. All of the content of a script is contained wi
     "question":  "" ,
     "script": "Great {firstName}! You and {catName} can attend any of our Sunday catnip crawls. Tell me your email address and I'll send you more details."
     }
-}```
+}
+```
