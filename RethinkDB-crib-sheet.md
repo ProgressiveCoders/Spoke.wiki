@@ -1,4 +1,5 @@
 [Simple SQL queries and their RethinkDB equivs](https://rethinkdb.com/docs/sql-to-reql/python/)
+[Cookbook-style reference for more specific queries](https://rethinkdb.com/docs/cookbook/javascript/)
 
 Example query translations:
 
