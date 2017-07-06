@@ -10,4 +10,4 @@ ReQL (in Data Explorer)
 
 `r.db('spokedev').table('interaction_step').innerJoin(r.db('spokedev').table('campaign'),function(interaction_step, campaign){return interaction_step["campaign_id"]==campaign["id"]}).pluck({"right":"title", "left": ["answer_options","question","script"]}).filter({"right": {"title":"Cats"}}).zip()`
 
-There are several slightly different ReQL syntaxes for different programming languages - so anything you find by Googling may be slightly off. E.g. `inner_join` might convert to `innerJoin` depending on the context.
+There are several slightly different ReQL syntaxes for different programming languages - so anything you find by Googling may be slightly off. E.g. `inner_join` might convert to `innerJoin` depending on the context and language.
