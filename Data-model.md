@@ -53,7 +53,7 @@
 * answer_option: optionalString(),
 * created_at: timestamp()
 
-There is one script per campaign. All of the content of a script is contained within instances of interaction-step. The first step in a script has no parent_interaction_id. Answer_options for a question step are encoded as separate child steps of the question step.
+There is one script per campaign. All of the content of a script is contained within instances of interaction-step. Answer_options for a question step are encoded as separate steps with parent_interaction_id joining to the question step id.
 
 ### invite
 * id: type.string(),
