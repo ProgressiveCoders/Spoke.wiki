@@ -23,7 +23,7 @@ There are several slightly different ReQL syntaxes for different programming lan
 
 ## Complex examples
 
-### concatMap
+### concatMap (data explorer)
 
 QUERY:
 `r.db('spokedev').table('question_response').getAll('917987c3-929c-4c01-9fcd-61fbf1885edd', { index: 'campaign_contact_id'}).eqJoin('interaction_step_id', r.db('spokedev').table('interaction_step'))`
