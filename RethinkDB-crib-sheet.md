@@ -29,6 +29,7 @@ QUERY:
 `r.db('spokedev').table('question_response').getAll('917987c3-929c-4c01-9fcd-61fbf1885edd', { index: 'campaign_contact_id'}).eqJoin('interaction_step_id', r.db('spokedev').table('interaction_step'))`
 
 RESULT:
+
     {
         "left": {
             "campaign_contact_id":  "917987c3-929c-4c01-9fcd-61fbf1885edd" ,
@@ -57,7 +58,6 @@ RESULT:
             "script":  ""
         }
     }
-
     {
         "left": {
             "campaign_contact_id":  "917987c3-929c-4c01-9fcd-61fbf1885edd" ,
@@ -92,7 +92,7 @@ QUERY:
 
 RESULT:
 
-{
+    {
     "interaction_step_id":  "f4fd1978-2ad2-55a4-a8b3-f512b6b1cf7c" ,
     "value":  "Well"
     } {
