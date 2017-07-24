@@ -12,7 +12,7 @@
 
 5. As a texter, I want an email when my texting assignment is ready (requires MAILGUN API integration)
 
-5. As an admin, I want to be able to create a campaign, by including: 
+6. As an admin, I want to be able to create a campaign, by including: 
 - The title, description, due date
 - Upload a contacts csv with at least firstName, lastName and cell fields, and additional custom fields
 - See a prompt that includes a link to share with volunteer texters. And once the texters accept the invitation, see a list of invited texters. And be able to assign contacts to volunteer texters manually or via auto-split 
@@ -20,6 +20,6 @@
 - Create possible canned responses
 - Press 'start this campaign!' and see that I've created a campaign
 
-6. As an admin, I want to visit my admin dashboard, visit previously created campaigns and view the amount of texts sent my volunteers for each volunteer and see a pie chart synthesizing response results
+7. As an admin, I want to visit my admin dashboard, visit previously created campaigns and view the amount of texts sent my volunteers for each volunteer and see a pie chart synthesizing response results
 
-7. As a texter, once I've finished my first round of texts, be able to visit my dashboard, see unfinished assignments and see a prompt to 'send replies' based on assignment (note, if the script did not ask for a reply, the texter will not see a reply)
+8. As a texter, once I've finished my first round of texts, be able to visit my dashboard, see unfinished assignments and see a prompt to 'send replies' based on assignment (note, if the script did not ask for a reply, the texter will not see a reply)
