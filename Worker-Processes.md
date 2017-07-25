@@ -21,4 +21,4 @@ These processes take messages with `send_status` of `'QUEUED'` out of the `messa
 
 ## number-assigner.js
 
-?? Not sure what this is doing. ??
+This process adds the `user_number` to outgoing messages. `user_number` is the number that sends the message. It will default to the number that sent the last message to the recipient. Otherwise, it will pick the first number assigned to the texter. Any texter who doesn't have a number assigned already will request one from the service sending the message (e.g. Twilio).
