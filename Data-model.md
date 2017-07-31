@@ -115,6 +115,7 @@ There is one script per campaign. All of the content of a script is contained wi
 * interaction_step_id: requiredString(),
 * value: requiredString(),
 * created_at: timestamp()
+interaction_step_id is the interaction_step ID of the corresponding question step.
 
 ### user
 * id: type.string(),
