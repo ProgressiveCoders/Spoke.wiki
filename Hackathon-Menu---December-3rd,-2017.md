@@ -18,6 +18,8 @@ https://github.com/MoveOnOrg/Spoke/issues/419 (Display Campaign Id next to a Cam
 
 https://github.com/MoveOnOrg/Spoke/issues/420 (Admin People Menu: Add section to see what texters are assigned to what live campaigns)
 
+https://github.com/MoveOnOrg/Spoke/issues/421 (Retry web api requests on DNS failure)
+
 ### Medium and Challenging!
 https://github.com/MoveOnOrg/Spoke/issues/182 (Ability for texters to revisit completed text conversations)
 
