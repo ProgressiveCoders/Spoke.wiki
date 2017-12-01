@@ -12,19 +12,18 @@ https://github.com/MoveOnOrg/Spoke/issues?q=is%3Aopen+is%3Aissue+label%3A%22good
 ### Below we've listed issues that we encourage you to work on (as requested by users who already use Spoke). 
 
 ### Easy and Wonderful!
-https://github.com/MoveOnOrg/Spoke/issues/341
+https://github.com/MoveOnOrg/Spoke/issues/341 (Create button to take you to the Home Screen for Texter View)
 
-https://github.com/MoveOnOrg/Spoke/issues/419
+https://github.com/MoveOnOrg/Spoke/issues/419 (Display Campaign Id next to a Campaign in Admin Campaign Dashboard)
 
-https://github.com/MoveOnOrg/Spoke/issues/420
+https://github.com/MoveOnOrg/Spoke/issues/420 (Admin People Menu: Add section to see what texters are assigned to what live campaigns)
 
 ### Medium and Challenging!
-https://github.com/MoveOnOrg/Spoke/issues/182
+https://github.com/MoveOnOrg/Spoke/issues/182 (Ability for texters to revisit completed text conversations)
 
-https://github.com/MoveOnOrg/Spoke/issues/417
 
 ### Potentially Difficult!
-https://github.com/MoveOnOrg/Spoke/issues/359
+https://github.com/MoveOnOrg/Spoke/issues/359 (auto-optout repliers who send with profanity)
 
 ## For more information on contributing to Spoke:
 https://github.com/MoveOnOrg/Spoke/blob/master/CONTRIBUTING.md
