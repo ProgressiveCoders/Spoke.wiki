@@ -23,6 +23,9 @@ https://github.com/MoveOnOrg/Spoke/issues/421 (Retry web api requests on DNS fai
 ### Medium and Challenging!
 https://github.com/MoveOnOrg/Spoke/issues/182 (Ability for texters to revisit completed text conversations)
 
+[https://github.com/MoveOnOrg/Spoke/pull/411](Help QA and Debug a big merge from GetUp in Australia and several dependency updates)
+* Along with a follow-up PR to the PR: https://github.com/schuyler1d/Spoke/pull/1
+* Adding tests to ensure the big changes work
 
 ### Potentially Difficult!
 https://github.com/MoveOnOrg/Spoke/issues/359 (auto-optout repliers who send with profanity)
