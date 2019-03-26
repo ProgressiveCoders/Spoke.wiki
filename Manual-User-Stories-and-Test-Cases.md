@@ -1,4 +1,4 @@
-# User Stories - 
+## User Stories
 
 1. As a new user, I can visit localhost:3000/invite/invite_hashid, view a popup modal from auth0, create an account and then be redirected to the spoke site at localhost:3000
 
@@ -24,7 +24,7 @@
 
 9. As an admin, I want to be able to request and receive a report via email about an already created campaign (requires AWS key integration)
 
-# Spoke Testing
+## Spoke Testing
 Suggested steps for testing Spoke. These steps allow us to see if Spoke's 'basic' functionality works before updating the main branch and production.
 
 ## Testing Steps:
