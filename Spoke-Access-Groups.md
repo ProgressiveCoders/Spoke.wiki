@@ -23,3 +23,4 @@ Spoke Core Contributors **cannot**:
 - Use labels: “testing on staging”, “testing in production” related to mergability
 
 Spoke Core Contributors have supported Spoke through numerous code contributions and keep the project growing and thriving. Here is our current list of Core Contributors:
+- @azuzunaga
