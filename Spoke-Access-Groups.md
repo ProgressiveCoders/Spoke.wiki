@@ -24,3 +24,4 @@ Spoke Core Contributors **cannot**:
 
 Spoke Core Contributors have supported Spoke through numerous code contributions and keep the project growing and thriving. Here is our current list of Core Contributors:
 - @azuzunaga
+- @Filafb
