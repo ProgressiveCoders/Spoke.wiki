@@ -7,7 +7,7 @@ Spoke Stewards **can**:
 - Assign, close and reopen pull requests
 
 Spoke Stewards **cannot**:
-- Use labels: “testing on staging”, “testing in production” related to mergability
+- Use labels: “testing on stage”, “testing in production” related to mergability
 
 Spoke Stewards have dedicated time to making the repo a smooth sailing ship. Here is our current list of Stewards:
 - @deasterdaywfp
@@ -16,14 +16,17 @@ Spoke Stewards have dedicated time to making the repo a smooth sailing ship. Her
 Spoke Core Contributors are community members who have submitted at least 3 pull requests that follow the [pull request template format](https://github.com/MoveOnOrg/Spoke/pull/1192). They have all the privileges of a Spoke Steward with additional privileges related to the repo.
 
 Spoke Core Contributors **can**:
+- Apply labels to issues
+- Assign, close and reopen pull requests
 - Create branches off the main repo
 - Submit reviews that can approve or block a PR from being merged
 
 Spoke Core Contributors **cannot**:
 - Merge to main
 - Merge to stage-main
-- Use labels: “testing on staging”, “testing in production” related to mergability
+- Use labels: “testing on stage”, “testing in production” related to mergability
 
 Spoke Core Contributors have supported Spoke through numerous code contributions and keep the project growing and thriving. Here is our current list of Core Contributors:
 - @azuzunaga
 - @Filafb
+- @joemcl
