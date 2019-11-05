@@ -1,4 +1,5 @@
 There are two teams of community members who have extra access privileges on the repo. Any community member that has completed the criteria for being a member of a group is included.
+
 ## Spoke Stewards
 Spoke Stewards are community members who have submitted at least 3 issues that follow the [issue template format](https://github.com/MoveOnOrg/Spoke/issues/new/choose).
 
@@ -30,3 +31,20 @@ Spoke Core Contributors have supported Spoke through numerous code contributions
 - @azuzunaga
 - @Filafb
 - @joemcl
+
+Additionally, there is one extra access group to allow members who are not yet stewards or core contributors to review pull requests.
+
+## Spoke Reviewers
+Spoke Reviewers are community members who have successfully forked the repo and committed to working on an issue.
+
+Spoke Reviewers **can**:
+- Be assigned to review code
+
+Spoke Reviewers **cannot**:
+- Apply labels to issues
+- Assign, close and reopen pull requests
+- Create branches off the main repo
+- Submit reviews that can approve or block a PR from being merged
+- Use labels: “testing on stage”, “testing in production” related to mergability
+
+Spoke Reviewers help keep our code quality high. Here is our current list of Reviewers:
