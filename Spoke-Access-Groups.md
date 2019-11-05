@@ -32,7 +32,9 @@ Spoke Core Contributors have supported Spoke through numerous code contributions
 - @Filafb
 - @joemcl
 
-Additionally, there is one extra access group to allow members who are not yet stewards or core contributors to review pull requests.
+***
+
+There is one extra access group to allow members who are not yet stewards or core contributors to review pull requests.
 
 ## Spoke Reviewers
 Spoke Reviewers are community members who have successfully forked the repo and committed to working on an issue.
