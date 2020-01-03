@@ -12,6 +12,7 @@ Spoke Stewards **cannot**:
 
 Spoke Stewards have dedicated time to making the repo a smooth sailing ship. Here is our current list of Stewards:
 - @deasterdaywfp
+- @jeffm2001
 
 ## Spoke Core Contributors
 Spoke Core Contributors are community members who have submitted at least 3 pull requests that follow the [pull request template format](https://github.com/MoveOnOrg/Spoke/pull/1192). They have all the privileges of a Spoke Steward with additional privileges related to the repo.
