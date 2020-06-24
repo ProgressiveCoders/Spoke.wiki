@@ -33,6 +33,7 @@ Spoke Core Contributors have supported Spoke through numerous code contributions
 - @Filafb
 - @joemcl
 - @lperson
+- @JeremyParker
 
 ***
 
