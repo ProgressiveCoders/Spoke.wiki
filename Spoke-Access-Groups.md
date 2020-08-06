@@ -34,6 +34,7 @@ Spoke Core Contributors have supported Spoke through numerous code contributions
 - @lperson
 - @JeremyParker
 - @jeffm2001
+- @hiemanshu
 
 ***
 
